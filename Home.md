@@ -1,4 +1,4 @@
-# Ithkuil package
+Welcome to the **ithkuil** package wiki!
 
 This wiki will serve as the documentation for the Ithkuil package contained in this repo.
 
